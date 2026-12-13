@@ -304,7 +304,7 @@ liquid-glass-js/
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/liquid-glass-js.git
+git clone https://github.com/KRYPT-AUDIO/liquid-glass-js.git
 cd liquid-glass-js
 
 # Open in browser (requires local server for WebGL)
@@ -398,6 +398,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
   
   **Built with ❤️ for the future of web interfaces**
   
-  [Demo](https://your-demo-url.com) • [Issues](https://github.com/your-username/liquid-glass-js/issues) • [Discussions](https://github.com/your-username/liquid-glass-js/discussions)
+  [Demo](https://your-demo-url.com) • [Issues](https://github.com/KRYPT-AUDIO/liquid-glass-js/issues) • [Discussions](https://github.com/KRYPT-AUDIO/liquid-glass-js/discussions)
 
 </div>
